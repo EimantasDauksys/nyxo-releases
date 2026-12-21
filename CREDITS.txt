@@ -1,0 +1,44 @@
+Outside art in Nyxo
+===================
+
+1. Tabler Icons (filled): player-play, player-pause, player-skip-back, player-skip-forward
+   Used in: src/Art.cs, the signs on the transport buttons of the cassette, the tape deck, the wide player and the equalizer.
+   What was taken: only the path data of these four icons, unchanged. No code.
+   Author:  Pawel Kuna and contributors
+   Source:  https://github.com/tabler/tabler-icons (icons/filled/*.svg)
+   Licence: MIT, read on 2026-12-21 at https://raw.githubusercontent.com/tabler/tabler-icons/main/LICENSE
+   The notice below must go along with every copy of the program. It is also in the program itself (Art.Notice).
+
+MIT License
+
+Copyright (c) 2020-2026 Paweł Kuna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Everything else in the two widgets (cassette, reels, hubs, bay and door, head, needle meter, scope, knobs) was drawn for Nyxo.
+
+
+Looked at and not used
+----------------------
+- Openclipart 288811 "Compact Cassette" by ldezem, CC0: a traced black outline in hundreds of fragments, no separate reels, no depth.
+- FreeSVG 1878 and 85960 (cassettes from Openclipart), CC0: only the pages could be read, not the drawings.
+- Wikimedia Commons "ASC AS3000 drawing" and "Pioneer CT-3000 drawing" by Retired electrician, CC0: drawings of real decks of real makers, 270 to 350 KB with filters.
+- svg-knob by francoisgeorgy, MIT: flat disks with an arc, plainer than our own knob.
+- Phosphor "cassette-tape": a one-color icon, too simple for a widget.
