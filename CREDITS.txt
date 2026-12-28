@@ -2,7 +2,7 @@ Outside art in Nyxo
 ===================
 
 1. Tabler Icons (filled): player-play, player-pause, player-skip-back, player-skip-forward
-   Used in: src/Art.cs, the signs on the transport buttons of the cassette, the tape deck, the wide player and the equalizer.
+   Used in: src/Widgets/Art.cs, the signs on the transport buttons of the cassette, the tape deck, the wide player and the equalizer.
    What was taken: only the path data of these four icons, unchanged. No code.
    Author:  Pawel Kuna and contributors
    Source:  https://github.com/tabler/tabler-icons (icons/filled/*.svg)
@@ -35,6 +35,12 @@ SOFTWARE.
 Everything else in the two widgets (cassette, reels, hubs, bay and door, head, needle meter, scope, knobs) was drawn for Nyxo.
 
 
+2. Moving wallpapers (src/Look/WebWalls.cs, WebClip)
+   Nothing of them is in the program: a video is downloaded from its own site when the user clicks it.
+   Sources: ESO, ESA/Hubble and ESA/Webb (CC BY), Wikimedia Commons (CC BY, CC BY-SA) and zfootage.com on archive.org (CC BY).
+   The maker and the licence of each one stand in the list and below its picture in the settings, with a link to its page.
+
+
 Looked at and not used
 ----------------------
 - Openclipart 288811 "Compact Cassette" by ldezem, CC0: a traced black outline in hundreds of fragments, no separate reels, no depth.
@@ -42,3 +48,5 @@ Looked at and not used
 - Wikimedia Commons "ASC AS3000 drawing" and "Pioneer CT-3000 drawing" by Retired electrician, CC0: drawings of real decks of real makers, 270 to 350 KB with filters.
 - svg-knob by francoisgeorgy, MIT: flat disks with an arc, plainer than our own knob.
 - Phosphor "cassette-tape": a one-color icon, too simple for a widget.
+
+Outline of the Tiger I in the War Thunder teams example: traced from "Panzer VI tiger" by Marseille77, Wikimedia Commons, public domain.
